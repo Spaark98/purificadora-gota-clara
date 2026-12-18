@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Purificadora Gota Clara | Agua purificada a domicilio en Gaviotas, Villahermosa</title>
+  <meta name="description" content="Recarga de garrafones de 20 litros y reparto a domicilio en la colonia Gaviotas, Villahermosa. Pide tu agua por WhatsApp y te la llevamos el mismo día.">
+  <meta name="theme-color" content="#0B4F8A">
+  <meta property="og:title" content="Purificadora Gota Clara">
+  <meta property="og:description" content="Agua purificada a domicilio en Gaviotas, Villahermosa. Pide por WhatsApp.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%230B4F8A'/%3E%3Cpath d='M32 12C24 24 18 31 18 39a14 14 0 0 0 28 0c0-8-6-15-14-27z' fill='%23fff'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --azul: #0B4F8A;
+      --azul-oscuro: #08365E;
+      --agua: #E8F4FC;
+      --agua-2: #CFE7F7;
+      --acento: #0A7E8C;
+      --wa: #0E7A35;
+      --texto: #1F2D3A;
+      --suave: #4A5B6B;
+      --radio: 16px;
+      --sombra: 0 8px 24px rgba(8, 54, 94, 0.12);
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; color: var(--texto); background: #fff; }
+    img, svg { max-width: 100%; height: auto; display: block; }
+    h1, h2, h3 { color: var(--azul-oscuro); line-height: 1.2; margin: 0 0 .5em; }
+    h1 { font-size: clamp(2rem, 6.5vw, 3.3rem); }
+    h2 { font-size: clamp(1.6rem, 4.5vw, 2.3rem); }
+    a { color: var(--azul); }
+    .contenedor { width: min(1100px, 92%); margin-inline: auto; }
+
+    /* Header */
+    .header { position: sticky; top: 0; z-index: 10; background: #fff; border-bottom: 1px solid var(--agua-2); }
+    .header__barra { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem; padding: .7rem 0; }
+    .logo { display: flex; align-items: center; gap: .6rem; font-weight: 800; font-size: 1.15rem; color: var(--azul-oscuro); text-decoration: none; }
+    .nav { list-style: none; display: flex; gap: 1.2rem; margin: 0; padding: 0; }
+    .nav a { text-decoration: none; font-weight: 600; display: inline-block; padding: .35rem 0; }
+
+    /* Hero */
+    .hero { background: linear-gradient(180deg, var(--agua) 0%, #fff 100%); padding: 2.75rem 0 3rem; }
+    .hero__contenido { display: grid; gap: 2rem; align-items: center; }
+    .etiqueta { display: inline-block; margin: 0 0 1rem; padding: .3rem .85rem; border-radius: 999px; background: var(--azul); color: #fff; font-weight: 700; font-size: .85rem; }
+    .hero p.lead { font-size: 1.1rem; color: var(--suave); max-width: 34rem; }
+    .datos { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: .35rem; font-weight: 600; }
+    .datos li::before { content: "✓"; color: var(--acento); font-weight: 800; margin-right: .5rem; }
+
+    /* Botones */
+    .btn { display: flex; align-items: center; justify-content: center; gap: .6rem; padding: .95rem 1.6rem; margin-top: 1.25rem; border-radius: 999px; font-weight: 700; font-size: 1.05rem; text-decoration: none; transition: transform .15s ease, box-shadow .15s ease; }
+    .btn:hover { transform: translateY(-2px); box-shadow: var(--sombra); }
+    .btn--wa { background: var(--wa); color: #fff; }
+
+    /* Secciones */
+    .seccion { padding: 3.5rem 0; }
+    .seccion--agua { background: var(--agua); }
+    .intro { color: var(--suave); margin-top: -.25rem; }
+
+    .precios { display: grid; gap: 1rem; grid-template-columns: 1fr; margin-top: 1.5rem; }
+    .tarjeta { background: #fff; border-radius: var(--radio); box-shadow: var(--sombra); padding: 1.4rem; border-top: 5px solid var(--acento); }
+    .tarjeta h3 { margin-bottom: .2rem; }
+    .tarjeta p { margin: 0; color: var(--suave); }
+    .precio { margin-top: .7rem !important; font-size: 1.7rem; font-weight: 800; color: var(--azul) !important; }
+
+    .pasos { list-style: none; counter-reset: paso; padding: 0; margin: 1.5rem 0 0; display: grid; gap: 1rem; }
+    .pasos li { counter-increment: paso; background: #fff; border-radius: var(--radio); box-shadow: var(--sombra); padding: 1.1rem 1.1rem 1.1rem 4rem; position: relative; }
+    .pasos li::before { content: counter(paso); position: absolute; left: 1rem; top: 1.05rem; width: 2.2rem; height: 2.2rem; border-radius: 50%; display: grid; place-items: center; background: var(--azul); color: #fff; font-weight: 800; }
+
+    .reparto { display: grid; gap: 1.5rem; }
+    .horario { background: #fff; border-radius: var(--radio); box-shadow: var(--sombra); padding: 1.4rem; }
+    .horario p { margin: .25rem 0; }
+    .colonias { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; list-style: none; margin: 1rem 0 0; }
+    .colonias li { background: var(--agua-2); color: var(--azul-oscuro); border-radius: 999px; padding: .3rem .85rem; font-weight: 600; font-size: .95rem; }
+
+    .faq details { background: #fff; border-radius: var(--radio); box-shadow: var(--sombra); padding: 1rem 1.2rem; margin-top: .8rem; }
+    .faq summary { cursor: pointer; font-weight: 700; color: var(--azul-oscuro); padding: .2rem 0; }
+    .faq details p { margin: .6rem 0 0; color: var(--suave); }
+
+    .cta-final { text-align: center; background: var(--azul); color: #fff; }
+    .cta-final h2 { color: #fff; }
+    .cta-final p { color: #E8F4FC; }
+    .cta-final .btn { display: inline-flex; }
+
+    .footer { background: var(--azul-oscuro); color: #D6E8F5; padding: 1.5rem 0; font-size: .9rem; text-align: center; }
+    .footer p { margin: .2rem 0; }
+
+    .wa-flotante { position: fixed; right: 1rem; bottom: 1rem; z-index: 20; width: 58px; height: 58px; border-radius: 50%; display: grid; place-items: center; background: var(--wa); color: #fff; box-shadow: var(--sombra); }
+
+    @media (min-width: 768px) {
+      .hero { padding: 4.5rem 0; }
+      .hero__contenido { grid-template-columns: 1.15fr 1fr; }
+      .precios { grid-template-columns: repeat(3, 1fr); }
+      .pasos { grid-template-columns: repeat(2, 1fr); }
+      .reparto { grid-template-columns: 1fr 1fr; align-items: start; }
+      .btn { display: inline-flex; }
+      .wa-flotante { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <div class="contenedor header__barra">
+      <a href="#inicio" class="logo">
+        <svg width="40" height="40" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#0B4F8A"/><path d="M32 12C24 24 18 31 18 39a14 14 0 0 0 28 0c0-8-6-15-14-27z" fill="#fff"/><path d="M26 40a7 7 0 0 0 6 6" fill="none" stroke="#0A7E8C" stroke-width="3" stroke-linecap="round"/></svg>
+        <span>Purificadora Gota Clara</span>
+      </a>
+      <nav aria-label="Menú principal">
+        <ul class="nav">
+          <li><a href="#precios">Precios</a></li>
+          <li><a href="#reparto">Reparto</a></li>
+          <li><a href="#preguntas">Preguntas</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="contenedor hero__contenido">
+        <div>
+          <p class="etiqueta">Reparto a domicilio en Gaviotas</p>
+          <h1>Agua purificada en tu puerta, sin salir de casa.</h1>
+          <p class="lead">Recargamos tu garrafón de 20 litros y te lo llevamos el mismo día. Pide por WhatsApp en un minuto.</p>
+          <ul class="datos">
+            <li>Entrega el mismo día</li>
+            <li>Garrafones sanitizados en cada recarga</li>
+            <li>Pago en efectivo o transferencia</li>
+          </ul>
+          <a class="btn btn--wa" href="https://wa.me/?text=Hola%20Purificadora%20Gota%20Clara,%20quiero%20pedir%20garrafones.%20Mi%20direcci%C3%B3n%20es:" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+            Pedir garrafón por WhatsApp
+          </a>
+        </div>
+        <svg viewBox="0 0 520 400" role="img" aria-label="Ilustración de un garrafón de agua purificada con gotas">
+          <defs><clipPath id="marco"><rect width="520" height="400" rx="24"/></clipPath></defs>
+          <g clip-path="url(#marco)">
+          <rect width="520" height="400" fill="#CFE7F7"/>
+          <circle cx="420" cy="90" r="110" fill="#E8F4FC"/>
+          <rect x="0" y="318" width="520" height="82" rx="0" fill="#9FCDEB"/>
+          <rect x="190" y="60" width="60" height="40" rx="8" fill="#0B4F8A"/>
+          <path d="M170 100h100c30 0 45 20 45 45v150c0 22-18 38-40 38H165c-22 0-40-16-40-38V145c0-25 15-45 45-45z" fill="#fff" stroke="#0B4F8A" stroke-width="8"/>
+          <path d="M131 200h178v95c0 20-16 34-36 34H167c-20 0-36-14-36-34z" fill="#7CC0EA"/>
+          <path d="M131 200c30-14 60 14 89 0s59-14 89 0" fill="none" stroke="#0B4F8A" stroke-width="5"/>
+          <path d="M380 170c-16 24-26 38-26 52a26 26 0 0 0 52 0c0-14-10-28-26-52z" fill="#0A7E8C"/>
+          <path d="M440 230c-10 15-16 24-16 32a16 16 0 0 0 32 0c0-8-6-17-16-32z" fill="#0B4F8A"/>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <section id="precios" class="seccion">
+      <div class="contenedor">
+        <h2>Precios</h2>
+        <p class="intro">Precios en pesos mexicanos. Proyecto escolar: precios de ejemplo.</p>
+        <div class="precios">
+          <article class="tarjeta">
+            <h3>Recarga en el local</h3>
+            <p>Garrafón de 20 litros. Traes tu garrafón y lo recargas en el momento.</p>
+            <p class="precio">$25</p>
+          </article>
+          <article class="tarjeta">
+            <h3>Recarga a domicilio</h3>
+            <p>Garrafón de 20 litros entregado en tu puerta. Mínimo un garrafón.</p>
+            <p class="precio">$30</p>
+          </article>
+          <article class="tarjeta">
+            <h3>Garrafón nuevo con agua</h3>
+            <p>Para quien empieza: garrafón nuevo de 20 litros ya lleno.</p>
+            <p class="precio">$120</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion seccion--agua" aria-labelledby="titulo-proceso">
+      <div class="contenedor">
+        <h2 id="titulo-proceso">Así purificamos tu agua</h2>
+        <ol class="pasos">
+          <li><strong>Filtración de sedimentos</strong> para retirar arena y partículas.</li>
+          <li><strong>Carbón activado</strong> para quitar cloro, olor y sabor.</li>
+          <li><strong>Ósmosis inversa</strong> para reducir sales y metales.</li>
+          <li><strong>Luz ultravioleta y ozono</strong> para eliminar bacterias.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="reparto" class="seccion">
+      <div class="contenedor reparto">
+        <div>
+          <h2>Zona de reparto y horario</h2>
+          <p>Llevamos tu agua a la colonia Gaviotas y alrededores:</p>
+          <ul class="colonias">
+            <li>Gaviotas Norte</li>
+            <li>Gaviotas Sur</li>
+            <li>Malecón</li>
+            <li>Fraccionamientos cercanos</li>
+          </ul>
+        </div>
+        <div class="horario">
+          <p><strong>Lunes a sábado:</strong> 8:00 a 19:00 h</p>
+          <p><strong>Domingo:</strong> 8:00 a 13:00 h</p>
+          <p><strong>Pedidos antes de las 17:00 h</strong> se entregan el mismo día.</p>
+          <a class="btn btn--wa" href="https://wa.me/?text=Hola%20Purificadora%20Gota%20Clara,%20quiero%20pedir%20garrafones.%20Mi%20direcci%C3%B3n%20es:" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="preguntas" class="seccion seccion--agua faq">
+      <div class="contenedor">
+        <h2>Preguntas frecuentes</h2>
+        <details>
+          <summary>¿Cuántos garrafones tengo que pedir para el reparto?</summary>
+          <p>Desde un garrafón te lo llevamos. Si pides tres o más, la entrega tiene prioridad.</p>
+        </details>
+        <details>
+          <summary>¿Cómo puedo pagar?</summary>
+          <p>En efectivo al recibir o por transferencia. Te enviamos los datos por WhatsApp.</p>
+        </details>
+        <details>
+          <summary>¿Lavan los garrafones?</summary>
+          <p>Sí. Cada garrafón se lava y se sanitiza antes de llenarlo.</p>
+        </details>
+        <details>
+          <summary>¿Surten a negocios y oficinas?</summary>
+          <p>Sí. Para fondas, oficinas y escuelas hacemos entregas programadas cada semana.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="seccion cta-final">
+      <div class="contenedor">
+        <h2>¿Se te está acabando el agua?</h2>
+        <p>Mándanos tu pedido y tu dirección. Nosotros nos encargamos del resto.</p>
+        <a class="btn btn--wa" href="https://wa.me/?text=Hola%20Purificadora%20Gota%20Clara,%20quiero%20pedir%20garrafones.%20Mi%20direcci%C3%B3n%20es:" target="_blank" rel="noopener">Pedir garrafón por WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="contenedor">
+      <p>© 2026 Purificadora Gota Clara · Colonia Gaviotas, Villahermosa, Tabasco</p>
+      <p>Negocio ficticio de ejemplo · Proyecto escolar de Luis Angel Vidal Castro · Diplomado 2603 · UMAEE</p>
+    </div>
+  </footer>
+
+  <a class="wa-flotante" href="https://wa.me/?text=Hola%20Purificadora%20Gota%20Clara,%20quiero%20pedir%20garrafones.%20Mi%20direcci%C3%B3n%20es:" target="_blank" rel="noopener" aria-label="Pedir garrafón por WhatsApp">
+    <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3z"/></svg>
+  </a>
+
+</body>
+</html>
